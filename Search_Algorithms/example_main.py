@@ -1,6 +1,6 @@
 from env.env import play
-from BFS.bfs import bfs
+from UCS.ucs import ucs
 
 
 if __name__ == "__main__":
-    play('easy', bfs, delay= 1000)
+    play('easy', ucs, delay= 500)
