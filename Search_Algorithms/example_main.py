@@ -1,11 +1,6 @@
 from env.env import play
+from BFS.bfs import bfs
 
-def bfs(state):
-    actions = []
-
-    # Implement Search algorithm here
-
-    return actions
 
 if __name__ == "__main__":
-    play('easy', bfs, delay=500)
+    play('easy', bfs, delay= 200)
