@@ -3,4 +3,4 @@ from BFS.bfs import bfs
 
 
 if __name__ == "__main__":
-    play('easy', bfs, delay= 200)
+    play('easy', bfs, delay= 1000)

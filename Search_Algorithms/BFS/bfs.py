@@ -1,13 +1,7 @@
 from collections import deque
 
 def bfs(initial_state):
-    """
-    Breadth-First Search tailored to the course env:
-    - Avoid expands when enemy is adjacent.
-    - Allow 'wait' (toward_walls=True) only if enemy will be adjacent next step.
-    - Track visited by (agent_pos, remaining_targets) to cut repeats.
-    """
-    # ---------- small helpers (kept local to avoid polluting namespace) ----------
+
     def manhattan(a, b):
         return abs(a[0] - b[0]) + abs(a[1] - b[1])
 
